@@ -1,0 +1,38 @@
+<!-- activity_screen2.xml -->
+<!-- Summary screen: shows a recap of data sent from MainActivity -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:paddingTop="96dp">
+
+    <!-- Screen title shown at the top of the recap screen -->
+    <TextView
+        android:id="@+id/titre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Récapitulatif"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- TextView used to display the multi-line recap content -->
+    <TextView
+        android:id="@+id/recap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:lineSpacingExtra="4dp"/>
+
+    <!-- Back button to return to the previous screen -->
+    <Button
+        android:id="@+id/btnRetour"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Retour"
+        android:layout_marginTop="20dp"
+        android:minHeight="48dp"/>
+
+</LinearLayout>

@@ -1,0 +1,109 @@
+<!-- activity_main.xml -->
+<!-- Main form screen: simple vertical form wrapped in a ScrollView so it scrolls on small screens. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <!-- Vertical container that holds all form fields. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="120dp">
+
+        <!-- Label for the name field. Displays the text for the following EditText. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom &amp; Prénom"
+            android:textStyle="bold"/>
+
+        <!-- Input for the user's full name. ID = nom. Uses person-name input type for better keyboard suggestions. -->
+        <EditText
+            android:id="@+id/nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : TEDRHI Med"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:autofillHints="name" />
+
+        <!-- Label for the email field. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:textStyle="bold"/>
+
+        <!-- Input for the user's email address. ID = email. Uses email input type for validation and keyboard. -->
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : med@gmail.com"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp"
+            android:autofillHints="emailAddress" />
+
+        <!-- Label for the phone field. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Téléphone"
+            android:textStyle="bold"/>
+
+        <!-- Input for the phone number. ID = phone. Uses phone input type to show numeric keypad. -->
+        <EditText
+            android:id="@+id/phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : +212600000000"
+            android:inputType="phone"
+            android:minHeight="48dp"
+            android:autofillHints="phone" />
+
+        <!-- Label for the address field. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adresse"
+            android:textStyle="bold"/>
+
+        <!-- Input for the postal address. ID = adresse. Uses postal address input type. -->
+        <EditText
+            android:id="@+id/adresse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : 50, massira ..."
+            android:inputType="textPostalAddress"
+            android:minHeight="48dp"
+            android:autofillHints="postalAddress" />
+
+        <!-- Label for the city field. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ville"
+            android:textStyle="bold"/>
+
+        <!-- Input for the city/locality. ID = ville. Uses capitalization for words. -->
+        <EditText
+            android:id="@+id/ville"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex : marrakech"
+            android:inputType="textCapWords"
+            android:minHeight="48dp"
+            android:autofillHints="postalAddressLocality"/>
+
+        <!-- Submit button. ID = btnEnvoyer. Margin top adds spacing from previous field. -->
+        <Button
+            android:id="@+id/btnEnvoyer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Envoyer"
+            android:layout_marginTop="20dp"
+            android:minHeight="48dp"/>
+    </LinearLayout>
+</ScrollView>
